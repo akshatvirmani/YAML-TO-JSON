@@ -26,7 +26,7 @@ const YamlToJson: React.FC = () => {
     <div style={{ display: "flex", flexDirection: "column", minHeight: "100vh", backgroundColor: "#fafafa" }}>
       <header style={{ textAlign: "center", padding: "18px", backgroundColor: "#333", color: "white" }}>
         <h1 style={{ margin: "1", fontSize: "2.5em", fontWeight: "bold" }}>YAML To JSON</h1>
-        <p style={{ margin: "6px 0 0 0", fontSize: "1em" }}>Convert YAML to JSON</p>
+        <p style={{ margin: "6px 0 0 0", fontSize: "1em" }}>Paste your YAML on the left and get valid, formatted JSON instantly on the right.</p>
       </header>
       <main style={{ flex: 1, display: "flex", justifyContent: "center", alignItems: "flex-start", gap: "16px", padding: "20px", color: "#636363" }}>
         <div style={{ display: "flex", gap: "16px", width: "100%", maxWidth: "1200px" }}>
@@ -46,7 +46,7 @@ const YamlToJson: React.FC = () => {
           />
 
           <textarea
-            placeholder="JSON output"
+            placeholder="Your converted JSON will appear here…"
             value={output}
             readOnly
             style={{
@@ -62,7 +62,7 @@ const YamlToJson: React.FC = () => {
         </div>
       </main>
       <footer style={{ textAlign: "center", padding: "15px", backgroundColor: "#eee", color: "#666", fontSize: "0.9em" }}>
-        <p> <a href="https://kusho.ai"> Made by <span style={{ color: "#0066cc" }}>KushoAI</span></a></p>
+        <p> No uploads. No signup. Just paste and convert. <br></br> <a href="https://kusho.ai"> Made by <span style={{ color: "#0066cc" }}>KushoAI</span></a></p>
       </footer>
     </div>
   );
